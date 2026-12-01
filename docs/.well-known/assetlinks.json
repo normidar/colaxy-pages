@@ -1,0 +1,24 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.normidar.ailabo",
+      "sha256_cert_fingerprints": [
+        "70:98:D0:4B:4B:25:8C:1E:D2:63:C4:EB:20:68:BE:BA:27:E5:22:34:85:83:D5:44:80:2B:D9:DF:50:3D:0F:D0",
+        "35:C8:49:35:D2:DE:CC:B5:7A:83:D0:AC:60:07:EF:EF:69:45:A7:50:D4:FF:BB:AE:60:22:75:4A:E7:39:F4:63",
+        "8A:F2:97:34:5A:32:6B:81:A8:57:DB:FB:1B:A7:FA:76:57:63:65:9E:90:D2:67:EF:FC:13:0A:2D:C8:23:B5:80"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.normidar.ailabo.dev",
+      "sha256_cert_fingerprints": [
+        "8A:F2:97:34:5A:32:6B:81:A8:57:DB:FB:1B:A7:FA:76:57:63:65:9E:90:D2:67:EF:FC:13:0A:2D:C8:23:B5:80"
+      ]
+    }
+  }
+]
