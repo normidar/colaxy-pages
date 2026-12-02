@@ -1,69 +1,61 @@
-# Gizlilik Politikası
+# Gizlilik Politikası (Polygon Wallet)
 
-_Son güncelleme: 18 Eylül 2026_
+_Son güncelleme: 2 Aralık 2026_
 
-**Polygon wallet** ("Uygulama") kullandığınız için teşekkür ederiz. Gizliliğinizi korumaya kararlıyız. Bu Gizlilik Politikası, Uygulamayı kullandığınızda bilgilerinizin nasıl toplandığını, kullanıldığını ve açıklandığını açıklar.
+Bu Gizlilik Politikası, geliştirici **normidar** ("biz") tarafından Google Play ve App Store'da yayınlanan, Polygon PoS ağı için kendi kendine saklamalı (self-custody) bir cüzdan uygulaması olan **Polygon Wallet** (paket adı `com.normidar.polygon`, "Uygulama") için geçerlidir. Uygulama bağımsız bir uygulamadır; Polygon Labs tarafından geliştirilmemiştir ve Polygon Labs ile bir bağlantısı yoktur. Bu politika, Uygulamanın hangi bilgileri nasıl işlediğini açıklar.
 
 ## 1. Topladığımız Bilgiler
 
-Kullanıcılardan **hiçbir kişisel tanımlayıcı bilgi toplamıyoruz**.
+Adınız, adresiniz veya telefon numaranız gibi **kişisel olarak tanımlayıcı bilgileri toplamayız** ve Uygulamada kullanıcı hesabı yoktur.
 
-Ancak, Uygulama aşağıdaki kişisel olmayan bilgileri toplayabilir veya bunlara erişebilir:
+Uygulama aşağıdaki bilgileri işler:
 
-- **Cüzdan bilgileri**: Oluşturulan cüzdan adresleri ve ilgili veriler (tümü cihazınızda yerel olarak saklanır)
-- **Uygulama kullanım verileri**: Firebase Analytics, özelliklerin nasıl kullanıldığına dair anonim, toplu istatistikler toplar (örneğin hangi işlemlerin ne sıklıkta yapıldığı). Cüzdan adreslerini, özel anahtarları, kurtarma ifadelerini veya işlem tutarlarını asla içermez. Bunu istediğiniz zaman Ayarlar'dan kapatabilirsiniz
-- **Çökme bilgileri**: Firebase Crashlytics, bir çökme olursa türünü ve konumunu toplar. Hata mesajı metnini veya girdiğiniz herhangi bir şeyi asla içermez
-- **Cihaz bilgileri**: İşletim sistemi sürümü ve ekran boyutu gibi anonim teknik ayrıntılarla sınırlı
+- **Özel anahtar ve kurtarma ifadesi**: cihazınızda oluşturulur veya içe aktarılır, şifrelenir ve yalnızca cihazınızda (iOS Anahtar Zinciri / Android Keystore) saklanır. Bize veya başka hiç kimseye asla gönderilmez.
+- **Cüzdan adresi ve blokzincir verileri**: bakiyelerinizi ve geçmişinizi göstermek ve işlem göndermek için Uygulama, herkese açık cüzdan adresinizi ve imzaladığınız işlemleri 4. bölümde listelenen blokzincir hizmetlerine gönderir. Herkese açık bir blokzincirdeki bilgiler (adresler, bakiyeler, işlemler) doğası gereği herkese açıktır ve herkes tarafından görülebilir.
+- **Uygulama kullanım verileri**: Firebase Analytics, özelliklerin nasıl kullanıldığına dair toplu istatistikleri (örneğin hangi ekranların açıldığı ve hangi işlemlerin yapıldığı), bir uygulama örneği kimliği ve temel cihaz bilgileriyle (cihaz modeli, işletim sistemi sürümü, dil ve yaklaşık ülke gibi) birlikte toplar. Cüzdan adreslerini, özel anahtarları, kurtarma ifadelerini veya işlem tutarlarını asla içermez. Bunu istediğiniz zaman Ayarlar'dan kapatabilirsiniz.
+- **Çökme bilgileri**: Uygulama çökerse Firebase Crashlytics, çökmenin türünü ve yerini, cihaz modeli ve işletim sistemi sürümüyle birlikte toplar. Hata mesajı metnini veya girdiğiniz hiçbir şeyi asla içermez. Ayarlar'da analizi kapatmak bunu da kapatır.
+- **Kamera**: yalnızca QR kodlarını taramak için cihazınızda kullanılır. Görüntüler kaydedilmez veya gönderilmez.
+- **Biyometrik / cihaz kimlik doğrulaması**: cihazınızın işletim sistemi tarafından yürütülür. Uygulama yalnızca kimlik doğrulamanın başarılı olup olmadığını öğrenir.
 
-※ Kişisel tanımlayıcı bilgileri (örn. ad, adres, iletişim bilgileri) toplamıyoruz.
+## 2. Bilgileri Nasıl Kullanırız
 
-## 2. Bilgilerinizi Nasıl Kullanırız
-
-Kişisel olmayan bilgileri yalnızca aşağıdaki amaçlar için kullanırız:
-
-- Cüzdan oluşturma ve yönetim özelliklerini sağlamak ve iyileştirmek
-- Hataları düzeltmek ve uygulama kararlılığını artırmak
-- Uygulama kullanımını analiz etmek (yalnızca analitik etkinse)
+- Cüzdan özelliklerini sunmak için (bakiyeleri ve geçmişi göstermek, token göndermek, dApp'lere bağlanmak)
+- Hangi özelliklerin kullanıldığını anlayarak Uygulamayı geliştirmek için
+- Hataları bulup düzeltmek ve kararlılığı artırmak için
 
 ## 3. Veri Depolama ve Paylaşım
 
-- Oluşturulan tüm cüzdan bilgileri ve diğer veriler yalnızca cihazınızda yerel olarak saklanır
-- Geliştirici veya üçüncü taraflarla hiçbir veri paylaşılmaz
-- Veriler açık eyleminiz olmadan (dışa aktarma veya paylaşma gibi) hiçbir sunucuya yüklenmez
+- Özel anahtarınız, kurtarma ifadeniz ve ayarlarınız yalnızca cihazınızda saklanır. Bunları saklayan bir sunucu işletmiyoruz.
+- Bilgilerinizi satmayız. 4. bölümde listelenen hizmet sağlayıcılar ve bağlanmayı seçtiğiniz dApp'ler dışında bilgileri üçüncü taraflarla paylaşmayız.
 
-## 4. Üçüncü Taraf Hizmetleri
+## 4. Üçüncü Taraf Hizmetler
 
-Uygulama aşağıdaki gibi üçüncü taraf hizmetleri kullanabilir:
+- **Polygon RPC düğümleri**: herkese açık RPC uç noktaları (dRPC, PublicNode, Tenderly, 1RPC) veya kendi eklediğiniz özel bir RPC URL'si, bakiyeleri okumak ve işlemleri yayınlamak için cüzdan adresinizi ve gönderdiğiniz işlemleri alır.
+- **Etherscan API** (Etherscan): işlem geçmişinizi sorgulamak için cüzdan adresinizi alır. Gizlilik politikası: <https://etherscan.io/privacyPolicy>
+- **WalletConnect** (Reown): bir dApp'e bağlandığınızda bağlantı istekleri WalletConnect ağı üzerinden iletilir; cüzdan adresiniz dApp ile yalnızca siz bağlantıyı onayladıktan sonra paylaşılır. Onayınız olmadan hiçbir şey imzalanmaz. Gizlilik politikası: <https://reown.com/privacy-policy>
+- **CoinGecko**: Uygulama, itibari para değerlerini göstermek için POL fiyatını alır. Hiçbir cüzdan bilgisi gönderilmez.
+- **Firebase Analytics / Firebase Crashlytics** (Google LLC): 1. bölümde açıklandığı gibi kullanım istatistikleri ve çökme raporları. Gizlilik politikası: <https://policies.google.com/privacy>
+- **Google Play / App Store**: Uygulama, mağazada daha yeni bir sürüm olup olmadığını kontrol eder.
 
-- **Polygon blok zinciri ağı** (cüzdan işlevselliği için)
-- **Firebase Analytics / Firebase Crashlytics** (Google tarafından sağlanır, toplu kullanım istatistikleri ve çökme raporlama için; Ayarlar'dan istediğiniz zaman vazgeçebilirsiniz)
+Her hizmet, aldığı verileri kendi gizlilik politikasına göre işler. Bu hizmetlere yapılan istekler şifreli (HTTPS) bağlantılar üzerinden gönderilir; şifresiz HTTP kullanan özel bir RPC yalnızca yerel ağ adresleri için kabul edilir.
 
-Bu hizmetler kendi gizlilik politikalarına göre anonim teknik bilgiler toplayabilir.
+## 5. Seçimleriniz ve Verilerin Silinmesi
 
-## 5. Güvenlik
-
-Cüzdan güvenliği en büyük önceliğimizdir. Uygulama:
-
-- Tüm cüzdan verilerini şifreler ve yerel olarak saklar
-- Özel anahtarları veya hassas bilgileri sunuculara iletmez
-- Endüstri standardı güvenlik uygulamalarını takip eder
+- Kullanım analizini ve çökme raporlarını istediğiniz zaman Ayarlar'dan kapatabilirsiniz.
+- Cüzdan verilerini Uygulama içinden veya Uygulamayı kaldırarak cihazdan silebilirsiniz. Önce kurtarma ifadenizi mutlaka yedekleyin: onu sizin için kurtaramayız.
+- Blokzincire zaten kaydedilmiş işlemler hiç kimse tarafından silinemez.
+- Bizde hiçbir hesap veya kişisel veri tutulmadığından, bizim tarafımızda düzeltilecek veya silinecek bir şey yoktur. Sorularınız için bizimle iletişime geçebilirsiniz.
 
 ## 6. Çocukların Gizliliği
 
-13 yaşından küçük çocuklardan bilerek kişisel veri toplamıyoruz. Bu tür verilerden haberdar olursak, derhal sileriz.
+Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve onlardan bilerek kişisel bilgi toplamayız.
 
-## 7. Haklarınız
+## 7. Bu Politikadaki Değişiklikler
 
-Kişisel veri saklamadığımız veya yönetmediğimiz için yönetilecek, düzeltilecek veya silinecek kullanıcı hesabı veya kişisel veri bulunmamaktadır. Herhangi bir endişeniz varsa, bizimle iletişime geçmekten çekinmeyin.
+Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Değişiklikler bu sayfada yayınlanacaktır.
 
-## 8. Bu Politikadaki Değişiklikler
+## 8. İletişim
 
-Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Herhangi bir değişiklik bu sayfada yayınlanacak ve uygulama içinde veya resmi web sitesinde bildirilecektir. Uygulamayı kullanmaya devam etmek, güncellenen politikayı kabul ettiğiniz anlamına gelir.
-
-## 9. Bizimle İletişim
-
-Bu Gizlilik Politikası hakkında herhangi bir sorunuz veya endişeniz varsa, lütfen bizimle iletişime geçin:
-
-**E-posta**: normidar7@gmail.com  
-**Geliştirici**: Normidar  
-**Uygulama Adı**: Polygon wallet - Polygon Wallet Creator
+- **Uygulama**: Polygon Wallet (`com.normidar.polygon`)
+- **Geliştirici**: normidar
+- **E-posta**: normidar7@gmail.com

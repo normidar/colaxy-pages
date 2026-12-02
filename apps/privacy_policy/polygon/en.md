@@ -1,69 +1,61 @@
-# Privacy Policy
+# Privacy Policy (Polygon Wallet)
 
-_Last updated: September 18, 2026_
+_Last updated: December 2, 2026_
 
-Thank you for using **Polygon wallet** ("the App"). We are committed to protecting your privacy. This Privacy Policy explains how your information is collected, used, and disclosed when you use the App.
+This Privacy Policy applies to **Polygon Wallet** (package name `com.normidar.polygon`, "the App"), a self-custody wallet app for the Polygon PoS network published on Google Play and the App Store by the developer **normidar** ("we", "us"). The App is an independent app and is not made by or affiliated with Polygon Labs. This policy explains what information the App handles and how.
 
 ## 1. Information We Collect
 
-We **do not collect any personally identifiable information** from users.
+We **do not collect personally identifiable information** such as your name, address, or phone number, and the App has no user accounts.
 
-However, the App may collect or access the following non-personal information:
+The App handles the following information:
 
-- **Wallet information**: Generated wallet addresses and related data (all stored locally on your device)
-- **App usage data**: Firebase Analytics collects anonymous, aggregate statistics about how features are used (e.g., which actions happen and how often). It never includes wallet addresses, private keys, mnemonics, or transaction amounts. You can turn this off at any time in Settings
-- **Crash information**: Firebase Crashlytics collects the type and location of a crash, if one occurs. It never includes error message text or anything you entered
-- **Device information**: Limited to anonymous technical details such as OS version and screen size
+- **Private key and recovery phrase**: created or imported on your device, encrypted, and stored only on your device (iOS Keychain / Android Keystore). They are never sent to us or to anyone else.
+- **Wallet address and blockchain data**: to show your balances and history and to send transactions, the App sends your public wallet address and the transactions you sign to the blockchain services listed in section 4. Information on a public blockchain (addresses, balances, transactions) is public by nature and can be seen by anyone.
+- **App usage data**: Firebase Analytics collects aggregate statistics about how features are used (for example, which screens are opened and which actions happen), together with an app instance identifier and basic device information (such as device model, OS version, language, and approximate country). It never includes wallet addresses, private keys, recovery phrases, or transaction amounts. You can turn this off at any time in Settings.
+- **Crash information**: if the App crashes, Firebase Crashlytics collects the type and location of the crash, together with the device model and OS version. It never includes error message text or anything you entered. Turning off analytics in Settings also turns this off.
+- **Camera**: used only to scan QR codes, on your device. Images are not saved or sent.
+- **Biometric / device authentication**: handled by your device's operating system. The App only receives whether authentication succeeded.
 
-※ We do not collect personally identifiable information (e.g., name, address, contact info).
+## 2. How We Use Information
 
-## 2. How We Use Your Information
-
-We use non-personal information only for the following purposes:
-
-- To provide and improve the wallet creation and management features
-- To fix bugs and improve app stability
-- To analyze app usage (only if analytics is enabled)
+- To provide the wallet features (showing balances and history, sending tokens, connecting to dApps)
+- To understand which features are used so we can improve the App
+- To find and fix bugs and improve stability
 
 ## 3. Data Storage and Sharing
 
-- All generated wallet information and other data are stored locally on your device only
-- No data is shared with the developer or third parties
-- Data is not uploaded to any server without your explicit action (such as exporting or sharing)
+- Your private key, recovery phrase, and settings are stored locally on your device only. We do not operate a server that stores them.
+- We do not sell your information. Apart from the service providers listed in section 4, and dApps you choose to connect to, we do not share information with third parties.
 
 ## 4. Third-Party Services
 
-The App may use third-party services such as:
+- **Polygon RPC nodes**: public RPC endpoints (dRPC, PublicNode, Tenderly, 1RPC), or a custom RPC URL you add yourself, receive your wallet address and the transactions you send, in order to read balances and broadcast transactions.
+- **Etherscan API** (Etherscan): receives your wallet address to look up your transaction history. Privacy policy: <https://etherscan.io/privacyPolicy>
+- **WalletConnect** (Reown): when you connect to a dApp, connection requests are relayed through the WalletConnect network, and your wallet address is shared with the dApp only after you approve the connection. Nothing is signed without your confirmation. Privacy policy: <https://reown.com/privacy-policy>
+- **CoinGecko**: the App fetches the POL price to show fiat values. No wallet information is sent.
+- **Firebase Analytics / Firebase Crashlytics** (Google LLC): usage statistics and crash reports as described in section 1. Privacy policy: <https://policies.google.com/privacy>
+- **Google Play / App Store**: the App checks the store for newer versions of the App.
 
-- **Polygon blockchain network** (for wallet functionality)
-- **Firebase Analytics / Firebase Crashlytics** (provided by Google, for aggregate usage statistics and crash reporting — you can opt out at any time in Settings)
+Each service handles the data it receives under its own privacy policy. Requests to these services are sent over encrypted (HTTPS) connections; a custom plain-HTTP RPC is only accepted for a local network address.
 
-These services may collect anonymous technical information as per their own privacy policies.
+## 5. Your Choices and Deleting Data
 
-## 5. Security
-
-Wallet security is our top priority. The App:
-
-- Encrypts and stores all wallet data locally
-- Does not transmit private keys or sensitive information to servers
-- Follows industry-standard security practices
+- Turn off usage analytics and crash reporting in Settings at any time.
+- Your wallet data can be removed from the device in the App or by uninstalling the App. Back up your recovery phrase first: we cannot recover it for you.
+- Transactions already recorded on the blockchain cannot be deleted by anyone.
+- Because we hold no account or personal data on our side, there is nothing for us to correct or delete. If you have a question, please contact us.
 
 ## 6. Children's Privacy
 
-We do not knowingly collect any personal data from children under the age of 13. If we become aware of any such data, we will delete it promptly.
+The App is not directed at children under 13, and we do not knowingly collect personal information from them.
 
-## 7. Your Rights
+## 7. Changes to This Policy
 
-Since we do not store or manage personal data, there is no user account or personal data to manage, correct, or delete. If you have any concerns, feel free to contact us.
+We may update this Privacy Policy from time to time. Changes will be posted on this page.
 
-## 8. Changes to This Policy
+## 8. Contact
 
-We may update this Privacy Policy from time to time. Any changes will be posted on this page and notified within the app or on the official website. Continued use of the App means you accept the updated policy.
-
-## 9. Contact Us
-
-If you have any questions or concerns about this Privacy Policy, please contact us at:
-
-**Email**: normidar7@gmail.com  
-**Developer**: Normidar  
-**App Name**: Polygon wallet - Polygon Wallet Creator
+- **App**: Polygon Wallet (`com.normidar.polygon`)
+- **Developer**: normidar
+- **Email**: normidar7@gmail.com

@@ -1,69 +1,61 @@
-# Política de Privacidad
+# Política de Privacidad (Polygon Wallet)
 
-_Última actualización: 18 de septiembre de 2026_
+_Última actualización: 2 de diciembre de 2026_
 
-Gracias por usar **Polygon wallet** ("la Aplicación"). Estamos comprometidos a proteger su privacidad. Esta Política de Privacidad explica cómo se recopila, utiliza y divulga su información cuando usa la Aplicación.
+Esta Política de Privacidad se aplica a **Polygon Wallet** (nombre de paquete `com.normidar.polygon`, "la App"), una billetera de autocustodia para la red Polygon PoS publicada en Google Play y en la App Store por el desarrollador **normidar** ("nosotros"). La App es una aplicación independiente y no ha sido creada por Polygon Labs ni está afiliada a ella. Esta política explica qué información maneja la App y cómo lo hace.
 
-## 1. Información que Recopilamos
+## 1. Información que recopilamos
 
-**No recopilamos ninguna información de identificación personal** de los usuarios.
+**No recopilamos información de identificación personal**, como su nombre, dirección o número de teléfono, y la App no tiene cuentas de usuario.
 
-Sin embargo, la Aplicación puede recopilar o acceder a la siguiente información no personal:
+La App maneja la siguiente información:
 
-- **Información de billetera**: Direcciones de billetera generadas y datos relacionados (todo almacenado localmente en su dispositivo)
-- **Datos de uso de la aplicación**: Firebase Analytics recopila estadísticas agregadas y anónimas sobre cómo se usan las funciones (por ejemplo, qué acciones se realizan y con qué frecuencia). Nunca incluye direcciones de billetera, claves privadas, frases mnemotécnicas ni importes de transacciones. Puede desactivarlo en cualquier momento desde Ajustes
-- **Información de fallos**: Firebase Crashlytics recopila el tipo y la ubicación de un fallo, si ocurre. Nunca incluye el texto del mensaje de error ni nada que haya introducido
-- **Información del dispositivo**: Limitado a detalles técnicos anónimos como la versión del sistema operativo y el tamaño de pantalla
+- **Clave privada y frase de recuperación**: se crean o importan en su dispositivo, se cifran y se guardan únicamente en él (Llavero de iOS / Android Keystore). Nunca se envían a nosotros ni a nadie más.
+- **Dirección de la billetera y datos de la blockchain**: para mostrar sus saldos e historial y enviar transacciones, la App envía su dirección pública y las transacciones que usted firma a los servicios de blockchain indicados en la sección 4. La información de una blockchain pública (direcciones, saldos, transacciones) es pública por naturaleza y cualquiera puede verla.
+- **Datos de uso de la App**: Firebase Analytics recopila estadísticas agregadas sobre el uso de las funciones (por ejemplo, qué pantallas se abren y qué acciones se realizan), junto con un identificador de instancia de la App e información básica del dispositivo (modelo, versión del sistema operativo, idioma y país aproximado). Nunca incluye direcciones de billetera, claves privadas, frases de recuperación ni importes de transacciones. Puede desactivarlo en cualquier momento en Ajustes.
+- **Información de fallos**: si la App falla, Firebase Crashlytics recopila el tipo y la ubicación del fallo, junto con el modelo del dispositivo y la versión del sistema operativo. Nunca incluye el texto de los mensajes de error ni nada de lo que usted haya introducido. Al desactivar las estadísticas en Ajustes, esto también se desactiva.
+- **Cámara**: se usa solo para escanear códigos QR, en su dispositivo. Las imágenes no se guardan ni se envían.
+- **Autenticación biométrica o del dispositivo**: la gestiona el sistema operativo de su dispositivo. La App solo recibe si la autenticación tuvo éxito.
 
-※ No recopilamos información de identificación personal (ej. nombre, dirección, información de contacto).
+## 2. Cómo usamos la información
 
-## 2. Cómo Usamos Su Información
+- Para ofrecer las funciones de la billetera (mostrar saldos e historial, enviar tokens, conectarse a dApps)
+- Para entender qué funciones se usan y así mejorar la App
+- Para encontrar y corregir errores y mejorar la estabilidad
 
-Usamos información no personal solo para los siguientes propósitos:
+## 3. Almacenamiento y uso compartido de datos
 
-- Para proporcionar y mejorar las funciones de creación y gestión de billeteras
-- Para corregir errores y mejorar la estabilidad de la aplicación
-- Para analizar el uso de la aplicación (solo si los análisis están habilitados)
+- Su clave privada, su frase de recuperación y sus ajustes se guardan solo en su dispositivo. No operamos ningún servidor que los almacene.
+- No vendemos su información. Aparte de los proveedores de servicios indicados en la sección 4 y de las dApps a las que usted decida conectarse, no compartimos información con terceros.
 
-## 3. Almacenamiento y Compartir de Datos
+## 4. Servicios de terceros
 
-- Toda la información de billetera generada y otros datos se almacenan localmente solo en su dispositivo
-- No se comparten datos con el desarrollador o terceros
-- Los datos no se suben a ningún servidor sin su acción explícita (como exportar o compartir)
+- **Nodos RPC de Polygon**: los puntos de acceso RPC públicos (dRPC, PublicNode, Tenderly, 1RPC), o una URL RPC personalizada que usted añada, reciben su dirección de billetera y las transacciones que envía, para leer saldos y difundir transacciones.
+- **API de Etherscan** (Etherscan): recibe su dirección de billetera para consultar su historial de transacciones. Política de privacidad: <https://etherscan.io/privacyPolicy>
+- **WalletConnect** (Reown): al conectarse a una dApp, las solicitudes de conexión se retransmiten a través de la red WalletConnect, y su dirección de billetera solo se comparte con la dApp después de que usted apruebe la conexión. Nada se firma sin su confirmación. Política de privacidad: <https://reown.com/privacy-policy>
+- **CoinGecko**: la App obtiene el precio de POL para mostrar valores en moneda fiduciaria. No se envía información de la billetera.
+- **Firebase Analytics / Firebase Crashlytics** (Google LLC): estadísticas de uso e informes de fallos, como se describe en la sección 1. Política de privacidad: <https://policies.google.com/privacy>
+- **Google Play / App Store**: la App consulta a la tienda si hay versiones más recientes de la App.
 
-## 4. Servicios de Terceros
+Cada servicio trata los datos que recibe conforme a su propia política de privacidad. Las solicitudes a estos servicios se envían por conexiones cifradas (HTTPS); un RPC personalizado con HTTP sin cifrar solo se acepta para una dirección de red local.
 
-La Aplicación puede usar servicios de terceros como:
+## 5. Sus opciones y eliminación de datos
 
-- **Red blockchain de Polygon** (para funcionalidad de billetera)
-- **Firebase Analytics / Firebase Crashlytics** (proporcionado por Google, para estadísticas de uso agregadas e informes de fallos; puede optar por no participar en cualquier momento desde Ajustes)
+- Puede desactivar las estadísticas de uso y los informes de fallos en Ajustes en cualquier momento.
+- Puede eliminar los datos de la billetera del dispositivo desde la App o desinstalando la App. Haga primero una copia de seguridad de su frase de recuperación: no podemos recuperarla por usted.
+- Nadie puede eliminar las transacciones ya registradas en la blockchain.
+- Como no conservamos ninguna cuenta ni datos personales, no hay nada que debamos corregir o eliminar. Si tiene alguna pregunta, contáctenos.
 
-Estos servicios pueden recopilar información técnica anónima según sus propias políticas de privacidad.
+## 6. Privacidad de los menores
 
-## 5. Seguridad
+La App no está dirigida a menores de 13 años y no recopilamos a sabiendas información personal de ellos.
 
-La seguridad de la billetera es nuestra máxima prioridad. La Aplicación:
+## 7. Cambios en esta política
 
-- Cifra y almacena todos los datos de billetera localmente
-- No transmite claves privadas o información sensible a servidores
-- Sigue prácticas de seguridad estándar de la industria
+Podemos actualizar esta Política de Privacidad de vez en cuando. Los cambios se publicarán en esta página.
 
-## 6. Privacidad de Menores
+## 8. Contacto
 
-No recopilamos conscientemente datos personales de niños menores de 13 años. Si nos enteramos de dichos datos, los eliminaremos de inmediato.
-
-## 7. Sus Derechos
-
-Como no almacenamos ni gestionamos datos personales, no hay cuenta de usuario o datos personales que gestionar, corregir o eliminar. Si tiene alguna preocupación, no dude en contactarnos.
-
-## 8. Cambios a Esta Política
-
-Podemos actualizar esta Política de Privacidad de vez en cuando. Cualquier cambio se publicará en esta página y se notificará dentro de la aplicación o en el sitio web oficial. El uso continuo de la Aplicación significa que acepta la política actualizada.
-
-## 9. Contáctanos
-
-Si tiene alguna pregunta o preocupación sobre esta Política de Privacidad, póngase en contacto con nosotros en:
-
-**Correo electrónico**: normidar7@gmail.com  
-**Desarrollador**: Normidar  
-**Nombre de la Aplicación**: Polygon wallet - Polygon Wallet Creator
+- **App**: Polygon Wallet (`com.normidar.polygon`)
+- **Desarrollador**: normidar
+- **Correo electrónico**: normidar7@gmail.com
