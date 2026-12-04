@@ -1,6 +1,6 @@
 # Privacy Policy (AI LABO)
 
-_Last updated: November 19, 2026_
+_Last updated: December 4, 2026_
 
 "AI LABO" (the "App") is a utility app that lets an AI operate device features on the user's behalf. This policy explains what information the App handles.
 
@@ -49,7 +49,7 @@ The following only applies if you use the app-provided AI model. None of this ha
 
 - Sign-in: You can sign in with Google, Apple, or an email address and password (via Firebase Authentication). Only your email address and an identifier issued by your chosen sign-in method are collected.
 - Backend server: Once signed in, your AI requests pass through a backend server the developer operates (Google Cloud Run, running on Google Cloud infrastructure) so it can check your subscription status and track your monthly usage (the cost of the AI you used). Instead of your account ID, the backend gives OpenRouter a pseudonymous ID derived from it.
-- Request records: for each AI request, the backend records only its outline: the kind (chat, image, video, audio or embedding), the model, the result or error code, how long it took, the number of messages, whether it contained an image, the names of the tools the AI called, and the number of tokens and the cost. The content of your messages, images, audio and tool results is never recorded. These records are deleted after 90 days and are used for support, troubleshooting, preventing abuse and monitoring costs.
+- Request records: for each AI request, the backend records only its outline: the kind (chat, image, video, audio or embedding), the model, the result or error code, the app's platform and version (for example "ios 1.0.1+76"), how long it took, the number of messages, whether it contained an image, the names of the tools the AI called, and the number of tokens and the cost. The content of your messages, images, audio and tool results is never recorded. These records are deleted after 90 days and are used for support, troubleshooting, preventing abuse and monitoring costs.
 - Video generation: to settle the charge for a video, the backend stores the job's ID, the model, the estimated cost and timestamps. The finished video is passed from OpenRouter to your device and is not stored on the server.
 - App verification: to make sure requests come from a genuine copy of the App, the App uses Firebase App Check, which relies on Google Play Integrity (Android) and Apple App Attest (iOS). This sends information about the app and device integrity to Google or Apple, not your content.
 - Subscription management: Purchases, restores, and subscription status are handled by RevenueCat (<https://www.revenuecat.com/privacy>). Your App Store / Google Play purchase information is shared with RevenueCat for this purpose.

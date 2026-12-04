@@ -1,6 +1,6 @@
 # Política de Privacidade (AI LABO)
 
-_Última atualização: 19 de novembro de 2026_
+_Última atualização: 4 de dezembro de 2026_
 
 A "AI LABO" (doravante "a App") é uma aplicação utilitária que permite a uma IA operar funcionalidades do dispositivo em nome do utilizador. Esta política explica que informação a App trata.
 
@@ -49,7 +49,7 @@ O seguinte aplica-se apenas se utilizar o modelo de IA fornecido pela app. Nada 
 
 - Início de sessão: Pode iniciar sessão com Google, Apple, ou email e palavra-passe (através do Firebase Authentication). Apenas são recolhidos o seu endereço de email e um identificador emitido pelo método de início de sessão escolhido.
 - Servidor backend: Após iniciar sessão, os seus pedidos de IA passam por um servidor backend operado pelo programador (Google Cloud Run, executado na infraestrutura da Google Cloud), para verificar o estado da subscrição e controlar a utilização mensal (o custo da IA que utilizou). Em vez do ID da sua conta, o backend entrega ao OpenRouter um ID pseudónimo derivado dele.
-- Registos de pedidos: para cada pedido de IA, o backend regista apenas um resumo: o tipo (chat, imagem, vídeo, áudio ou embedding), o modelo, o resultado ou código de erro, quanto tempo demorou, o número de mensagens, se continha uma imagem, os nomes das ferramentas chamadas pela IA, e o número de tokens e o custo. O conteúdo das suas mensagens, imagens, áudio e resultados de ferramentas nunca é registado. Estes registos são eliminados ao fim de 90 dias e são usados para suporte, resolução de problemas, prevenção de abusos e controlo de custos.
+- Registos de pedidos: para cada pedido de IA, o backend regista apenas um resumo: o tipo (chat, imagem, vídeo, áudio ou embedding), o modelo, o resultado ou código de erro, a plataforma e a versão da app (por exemplo, «ios 1.0.1+76»), quanto tempo demorou, o número de mensagens, se continha uma imagem, os nomes das ferramentas chamadas pela IA, e o número de tokens e o custo. O conteúdo das suas mensagens, imagens, áudio e resultados de ferramentas nunca é registado. Estes registos são eliminados ao fim de 90 dias e são usados para suporte, resolução de problemas, prevenção de abusos e controlo de custos.
 - Geração de vídeo: para liquidar a cobrança de um vídeo, o backend guarda o ID do trabalho, o modelo, o custo estimado e as datas. O vídeo final é reencaminhado do OpenRouter para o seu dispositivo e não é guardado no servidor.
 - Verificação da app: para confirmar que os pedidos vêm de uma cópia autêntica da App, é usado o Firebase App Check, que se baseia no Google Play Integrity (Android) e no Apple App Attest (iOS). Isto envia à Google ou à Apple informação sobre a integridade da app e do dispositivo, não o seu conteúdo.
 - Gestão de subscrição: As compras, restauros e o estado da subscrição são geridos pela RevenueCat (<https://www.revenuecat.com/privacy>). A sua informação de compra na App Store / Google Play é partilhada com a RevenueCat para este fim.

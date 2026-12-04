@@ -1,6 +1,6 @@
 # Gizlilik Politikası (AI LABO)
 
-_Son güncelleme: 19 Kasım 2026_
+_Son güncelleme: 4 Aralık 2026_
 
 "AI LABO" (bundan sonra "Uygulama" olarak anılacaktır), yapay zekanın kullanıcı adına cihaz özelliklerini çalıştırmasını sağlayan bir yardımcı program uygulamasıdır. Bu politika, Uygulamanın hangi bilgileri işlediğini açıklar.
 
@@ -49,7 +49,7 @@ Aşağıdakiler yalnızca uygulamanın sağladığı yapay zeka modelini kullanm
 
 - Giriş: Google, Apple veya e-posta adresi ve şifre ile giriş yapabilirsiniz (Firebase Authentication aracılığıyla). Yalnızca e-posta adresiniz ve seçtiğiniz giriş yönteminin verdiği bir tanımlayıcı toplanır.
 - Arka uç sunucusu: Giriş yaptıktan sonra yapay zeka istekleriniz, abonelik durumunuzu kontrol etmek ve aylık kullanımınızı (kullandığınız yapay zekanın maliyeti) takip etmek amacıyla geliştiricinin işlettiği bir arka uç sunucusundan (Google Cloud Run, Google Cloud altyapısında çalışır) geçer. Arka uç, OpenRouter'a hesap kimliğiniz yerine ondan türetilmiş takma bir kimlik verir.
-- İstek kayıtları: arka uç her yapay zeka isteği için yalnızca bir özet kaydeder: türü (sohbet, görsel, video, ses veya embedding), model, sonuç veya hata kodu, ne kadar sürdüğü, mesaj sayısı, görsel içerip içermediği, yapay zekanın çağırdığı araçların adları, token sayısı ve maliyet. Mesajlarınızın, görsellerinizin, seslerinizin ve araç sonuçlarının içeriği asla kaydedilmez. Bu kayıtlar 90 gün sonra silinir ve destek, sorun giderme, kötüye kullanımı önleme ve maliyet takibi için kullanılır.
+- İstek kayıtları: arka uç her yapay zeka isteği için yalnızca bir özet kaydeder: türü (sohbet, görsel, video, ses veya embedding), model, sonuç veya hata kodu, uygulamanın platformu ve sürümü (örneğin "ios 1.0.1+76"), ne kadar sürdüğü, mesaj sayısı, görsel içerip içermediği, yapay zekanın çağırdığı araçların adları, token sayısı ve maliyet. Mesajlarınızın, görsellerinizin, seslerinizin ve araç sonuçlarının içeriği asla kaydedilmez. Bu kayıtlar 90 gün sonra silinir ve destek, sorun giderme, kötüye kullanımı önleme ve maliyet takibi için kullanılır.
 - Video oluşturma: bir videonun ücretini kesinleştirmek için arka uç işin kimliğini, modeli, tahmini maliyeti ve zaman bilgilerini saklar. Bitmiş video OpenRouter'dan cihazınıza iletilir ve sunucuda saklanmaz.
 - Uygulama doğrulaması: isteklerin Uygulamanın orijinal bir kopyasından geldiğini doğrulamak için Google Play Integrity (Android) ve Apple App Attest (iOS) tabanlı Firebase App Check kullanılır. Bu, Google'a veya Apple'a içeriğinizi değil, uygulama ve cihaz bütünlüğüyle ilgili bilgileri gönderir.
 - Abonelik yönetimi: Satın almalar, geri yükleme ve abonelik durumu RevenueCat (<https://www.revenuecat.com/privacy>) tarafından yönetilir. App Store / Google Play satın alma bilgileriniz bu amaçla RevenueCat ile paylaşılır.
