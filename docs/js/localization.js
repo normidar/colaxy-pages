@@ -27,7 +27,7 @@ const translations = {
         ourApps: "私たちのアプリケーション",
         stampBookkeeping: "Stamp家計簿",
         stampBookkeepingDesc: "スタンプを押すような感覚で簡単に家計簿をつけることができるアプリ。視覚的で楽しい家計管理を実現します。",
-        fditor: "Fditor - Flutter AI Editor",
+        fditor: "Fditor - AI UIコードビルダー",
         fditorDesc: "AI技術を活用したFlutter開発エディター。コード補完、エラー修正、最適化提案など、開発を強力にサポートします。",
         startNow: "今すぐ始める",
         
@@ -80,7 +80,8 @@ const translations = {
         downloadMessage: "Stamp家計簿で、楽しく簡単な家計管理を始めませんか？",
         
         // Fditor固有の翻訳
-        fditorSubtitle: "Flutter AI Editor - AI技術でFlutter開発を革新",
+        fditorSubtitle: "AI UIコードビルダー - AIでFlutterのUIコードを生成・編集",
+        fditorTrademark: "FlutterおよびFlutterのロゴはGoogle LLCの商標です。FditorはGoogle LLCによる承認や提携を受けていない独立したアプリです。",
         aiFeatures: "AI支援機能",
         claudeIntegration: "Claude API連携",
         claudeIntegrationDesc: "Claudeのキーを入力すれば機能が使えるようになります。強力なAI技術をFlutter開発に活用できます。",
@@ -95,7 +96,7 @@ const translations = {
         qualityImprovementDesc: "ベストプラクティスの自動適用",
         learningSupport: "学習支援",
         learningSupportDesc: "AIが開発パターンを教えて学習を促進",
-        mainEditor: "AI搭載Flutter UIビルダー",
+        mainEditor: "AI搭載UIコードビルダー",
         mainEditorDesc: "保存したプロジェクトを一覧管理し、タップしてすぐに編集を再開できます。",
         aiAssistant: "コードエディタ&プレビュー",
         aiAssistantDesc: "「AIでコード生成」にプロンプトを送るだけでコードを生成・編集できます。",
@@ -198,7 +199,7 @@ const translations = {
         ourApps: "Our Applications",
         stampBookkeeping: "Stamp Bookkeeping",
         stampBookkeepingDesc: "An app that allows you to keep books easily with a stamp-like feeling. Achieves visual and enjoyable household management.",
-        fditor: "Fditor - Flutter AI Editor",
+        fditor: "Fditor - AI UI Code Builder",
         fditorDesc: "Flutter development editor powered by AI technology. Strongly supports development with code completion, error correction, and optimization suggestions.",
         startNow: "Get Started",
         
@@ -251,7 +252,8 @@ const translations = {
         downloadMessage: "Start fun and easy household management with Stamp Bookkeeping?",
         
         // Fditor-specific translations
-        fditorSubtitle: "Flutter AI Editor - Revolutionizing Flutter development with AI technology",
+        fditorSubtitle: "AI UI Code Builder - Generate and edit Flutter UI code with AI",
+        fditorTrademark: "Flutter and the related logo are trademarks of Google LLC. Fditor is an independent app and is not endorsed by or affiliated with Google LLC.",
         aiFeatures: "AI-Powered Features",
         claudeIntegration: "Claude API Integration",
         claudeIntegrationDesc: "Enter your Claude key to enable features. Leverage powerful AI technology for Flutter development.",
@@ -266,7 +268,7 @@ const translations = {
         qualityImprovementDesc: "Automatic application of best practices",
         learningSupport: "Learning Support",
         learningSupportDesc: "AI teaches development patterns to promote learning",
-        mainEditor: "AI-Powered Flutter UI Builder",
+        mainEditor: "AI-Powered UI Code Builder",
         mainEditorDesc: "Manage your saved projects in one list and jump right back into editing with a tap.",
         aiAssistant: "Code Editor & Preview",
         aiAssistantDesc: "Generate and edit code instantly by sending a prompt to \"Generate with AI\".",
@@ -369,7 +371,7 @@ const translations = {
         ourApps: "我们的应用程序",
         stampBookkeeping: "印章记账",
         stampBookkeepingDesc: "可以像盖章一样简单记账的应用。实现视觉化且愉快的家庭管理。",
-        fditor: "Fditor - Flutter AI编辑器",
+        fditor: "Fditor - AI UI代码构建器",
         fditorDesc: "利用AI技术的Flutter开发编辑器。通过代码补全、错误修正、优化建议等强力支持开发。",
         startNow: "立即开始",
         
@@ -422,7 +424,8 @@ const translations = {
         downloadMessage: "用印章记账开始有趣简单的记账管理？",
         
         // Fditor特定翻译
-        fditorSubtitle: "Flutter AI编辑器 - 用AI技术革新Flutter开发",
+        fditorSubtitle: "AI UI代码构建器 - 用 AI 生成和编辑 Flutter UI 代码",
+        fditorTrademark: "Flutter 及相关标志是 Google LLC 的商标。Fditor 是一款独立应用，未获得 Google LLC 的认可，也与其没有关联。",
         aiFeatures: "AI辅助功能",
         claudeIntegration: "Claude API集成",
         claudeIntegrationDesc: "输入Claude密钥即可启用功能。将强大的AI技术应用于Flutter开发。",
@@ -437,7 +440,7 @@ const translations = {
         qualityImprovementDesc: "自动应用最佳实践",
         learningSupport: "学习支持",
         learningSupportDesc: "AI教授开发模式促进学习",
-        mainEditor: "AI驱动的Flutter UI构建器",
+        mainEditor: "AI驱动的UI代码构建器",
         mainEditorDesc: "在项目列表中管理已保存的项目，点击即可继续编辑。",
         aiAssistant: "代码编辑器与预览",
         aiAssistantDesc: "只需向「AI生成代码」发送提示词，即可生成并编辑代码。",
