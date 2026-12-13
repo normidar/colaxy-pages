@@ -1,8 +1,8 @@
-# 隐私政策（Polygon Wallet）
+# 隐私政策（Colaxy Wallet）
 
 _最后更新：2026年12月2日_
 
-本隐私政策适用于开发者 **normidar**（以下简称"我们"）在 Google Play 和 App Store 上发布的 Polygon PoS 网络自托管钱包应用 **Polygon Wallet**（包名 `com.normidar.polygon`，以下简称"本应用"）。本应用是独立开发的应用，并非由 Polygon Labs 提供，与其不存在合作或隶属关系。本政策说明本应用会处理哪些信息以及如何处理。
+本隐私政策适用于开发者 **normidar**（以下简称"我们"）在 Google Play 和 App Store 上发布的 Polygon PoS 网络自托管钱包应用 **Colaxy Wallet**（包名 `com.normidar.polygon`，以下简称"本应用"）。本应用是独立开发的应用，并非由 Polygon Labs 提供，与其不存在合作或隶属关系。本政策说明本应用会处理哪些信息以及如何处理。
 
 ## 1. 我们处理的信息
 
@@ -56,6 +56,6 @@ _最后更新：2026年12月2日_
 
 ## 8. 联系方式
 
-- **应用**：Polygon Wallet（`com.normidar.polygon`）
+- **应用**：Colaxy Wallet（`com.normidar.polygon`）
 - **开发者**：normidar
 - **邮箱**：normidar7@gmail.com

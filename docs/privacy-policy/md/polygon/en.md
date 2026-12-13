@@ -1,8 +1,8 @@
-# Privacy Policy (Polygon Wallet)
+# Privacy Policy (Colaxy Wallet)
 
 _Last updated: December 2, 2026_
 
-This Privacy Policy applies to **Polygon Wallet** (package name `com.normidar.polygon`, "the App"), a self-custody wallet app for the Polygon PoS network published on Google Play and the App Store by the developer **normidar** ("we", "us"). The App is an independent app and is not made by or affiliated with Polygon Labs. This policy explains what information the App handles and how.
+This Privacy Policy applies to **Colaxy Wallet** (package name `com.normidar.polygon`, "the App"), a self-custody wallet app for the Polygon PoS network published on Google Play and the App Store by the developer **normidar** ("we", "us"). The App is an independent app and is not made by or affiliated with Polygon Labs. This policy explains what information the App handles and how.
 
 ## 1. Information We Collect
 
@@ -56,6 +56,6 @@ We may update this Privacy Policy from time to time. Changes will be posted on t
 
 ## 8. Contact
 
-- **App**: Polygon Wallet (`com.normidar.polygon`)
+- **App**: Colaxy Wallet (`com.normidar.polygon`)
 - **Developer**: normidar
 - **Email**: normidar7@gmail.com

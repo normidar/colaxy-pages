@@ -1,8 +1,8 @@
-# Gizlilik Politikası (Polygon Wallet)
+# Gizlilik Politikası (Colaxy Wallet)
 
 _Son güncelleme: 2 Aralık 2026_
 
-Bu Gizlilik Politikası, geliştirici **normidar** ("biz") tarafından Google Play ve App Store'da yayınlanan, Polygon PoS ağı için kendi kendine saklamalı (self-custody) bir cüzdan uygulaması olan **Polygon Wallet** (paket adı `com.normidar.polygon`, "Uygulama") için geçerlidir. Uygulama bağımsız bir uygulamadır; Polygon Labs tarafından geliştirilmemiştir ve Polygon Labs ile bir bağlantısı yoktur. Bu politika, Uygulamanın hangi bilgileri nasıl işlediğini açıklar.
+Bu Gizlilik Politikası, geliştirici **normidar** ("biz") tarafından Google Play ve App Store'da yayınlanan, Polygon PoS ağı için kendi kendine saklamalı (self-custody) bir cüzdan uygulaması olan **Colaxy Wallet** (paket adı `com.normidar.polygon`, "Uygulama") için geçerlidir. Uygulama bağımsız bir uygulamadır; Polygon Labs tarafından geliştirilmemiştir ve Polygon Labs ile bir bağlantısı yoktur. Bu politika, Uygulamanın hangi bilgileri nasıl işlediğini açıklar.
 
 ## 1. Topladığımız Bilgiler
 
@@ -56,6 +56,6 @@ Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Değişiklikler bu sa
 
 ## 8. İletişim
 
-- **Uygulama**: Polygon Wallet (`com.normidar.polygon`)
+- **Uygulama**: Colaxy Wallet (`com.normidar.polygon`)
 - **Geliştirici**: normidar
 - **E-posta**: normidar7@gmail.com

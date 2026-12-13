@@ -1,7 +1,7 @@
 {
     "name": "Coin Galaxy - normidar",
     "short_name": "Coin Galaxy",
-    "description": "日常生活をより便利にする革新的なアプリケーション群 - Stamp家計簿、Fditor、Polygon Wallet、速読ノベル",
+    "description": "日常生活をより便利にする革新的なアプリケーション群 - Stamp家計簿、Fditor、Colaxy Wallet、速読ノベル",
     "start_url": "/",
     "display": "standalone",
     "background_color": "#0a0a1a",
